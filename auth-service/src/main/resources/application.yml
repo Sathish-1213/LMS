@@ -1,0 +1,20 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: auth-service
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/library_auth
+eureka:
+  client:
+    serviceUrl:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
+
+app:
+  jwt:
+    # 256-bit Base64 secret (example only; replace in prod)
+    secret: VGhpc0lzQVNpbXBsZVNlY3JldFN0cmluZ1dpdGhFeGFjdGx5MzJCeXRlcw==
+    expiration-ms: 86400000
